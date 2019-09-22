@@ -1,0 +1,5 @@
+- openjdk 11
+- gradle
+    - springフォルダの中で、`gradle bootRun`
+- vue
+    - vueフォルダの中で、`npm run dev`
